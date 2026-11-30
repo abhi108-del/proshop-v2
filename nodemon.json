@@ -1,0 +1,1 @@
+{ "ignore": ["e2e-tests/**", "frontend/**"] }
